@@ -30,3 +30,7 @@ In this project, I worked on an E-commerce Customer Behavior dataset using Micro
 ## Project Outcome
 
 Created an Excel dashboard to analyse customer behaviour, understand spending patterns, and present useful business insights.
+
+## Dashboard Preview
+
+![E-commerce Dashboard](Screenshot%202026-12-20%20081904.png)
