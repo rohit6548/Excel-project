@@ -23,8 +23,9 @@ In this project, I worked on an E-commerce Customer Behavior dataset using Micro
 ## Project Files
 
 - **Dataset:** E-commerce Customer Behavior.xlsx
-- 
+- <a href="https://github.com/rohit6548/E-commerce-Customer-Behavior-Analysis/blob/main/E-commerce%20Customer%20Behavior.xlsx">dataset view</a>
 - **Dashboard:** Screenshot 2026-12-20 081904.png
+- <a href="https://github.com/rohit6548/E-commerce-Customer-Behavior-Analysis/blob/main/Screenshot%202026-12-20%20081904.png">dashboard view<a/>
 
 ## Project Outcome
 
