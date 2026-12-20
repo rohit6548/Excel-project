@@ -18,7 +18,10 @@ Key Analysis
 - 
 Project Files
 - Dataset.xlsx – Original customer dataset.
+-  ##dataset
+-  <a href="https://github.com/rohit6548/E-commerce-Customer-Behavior-Analysis/blob/main/E-commerce%20Customer%20Behavior.xlsx">dataset view</a>
 - Dashboard.png – Final Excel dashboard screenshot.
+- <a href="https://github.com/rohit6548/E-commerce-Customer-Behavior-Analysis/blob/main/Screenshot%202026-12-20%20081904.png">dashboard view<a/>
 - 
 Project Outcome
 Created an interactive Excel dashboard to analyse customer behaviour and present useful business insights.
